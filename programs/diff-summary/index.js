@@ -4,7 +4,7 @@ const bundles = require('./bundles');
 const files = require('./files');
 
 /**
- * Formats a given project name expected to be at under_score format.
+ * Formats a given project name expected to be in under_score format.
  * @param projectName
  * @returns {string}
  */
