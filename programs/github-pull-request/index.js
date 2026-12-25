@@ -11,7 +11,7 @@ const pull = require('./pull');
  * @param  {String} options.repo
  * @param  {String} options.pr
  * @param  {String} options.projectName
- * @param  {boolean} options.failOnSizeIncrease (optional) - fail the build if the size increase more than 5%
+ * @param  {boolean} options.failOnSizeIncrease (optional) - fail the build if the size increases by more than 5%
  * @param  {Array} options.bundle Two objects (before, after)
  * @param  {Array} options.file   Two objects (before, after)
  * @return {Object}
@@ -63,6 +63,6 @@ module.exports = async({token, user, repo, pr, bundle, file, appId, appPrivateKe
 /**
  * Check if argument is NOT a string or a number
  * @param  {Any} arg
- * @return {Boolen}
+ * @return {Boolean}
  */
 const notStringNorNumber = arg => !['string', 'number'].includes(typeof arg);

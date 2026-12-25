@@ -4,7 +4,7 @@ const keys = require('../../../lib/keys');
 
 /**
  * Create the markdown section for files
- * @param  {String} files
+ * @param  {Array} files
  * @return {String}
  */
 module.exports = async function files([before, after]) {

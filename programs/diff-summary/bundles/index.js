@@ -7,7 +7,7 @@ const keys = require('../../../lib/keys');
 
 /**
  * Create the markdown section for bundles
- * @param  {String} stats
+ * @param  {Array} stats
  * @return {String}
  */
 module.exports = async function bundles(stats) {
